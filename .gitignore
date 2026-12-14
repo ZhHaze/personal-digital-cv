@@ -1,0 +1,21 @@
+# Dependencies & build artifacts
+node_modules/
+dist/
+build/
+.next/
+out/
+
+# Vercel
+.vercel/
+
+# Environment variables & secrets (NEVER commit tokens or keys)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
